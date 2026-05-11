@@ -1,0 +1,9 @@
+venv/
+logs/
+models/
+piper/
+voices/
+__pycache__/
+*.pyc
+/tmp/
+*.wav

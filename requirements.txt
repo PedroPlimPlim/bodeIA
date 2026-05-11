@@ -1,0 +1,7 @@
+faster-whisper
+pyaudio
+requests
+numpy
+sounddevice
+scipy
+openwakeword
